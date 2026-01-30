@@ -5,7 +5,8 @@
 //     where:  ListenerPort      is the listener port of the EchoServer
 //             -q                disable log messages of connections and timeouts 
 //
-
+// Change-Log
+// 2026-01-30 - V.1.1.0 - Change-Log eingefügt
 import java.net.*;
 import java.io.*;
 import java.util.*;
@@ -18,7 +19,7 @@ public class MyEchoServer extends Thread {
 	
 	public static void main(String[] args) throws IOException {
 		
-		String version = new String( "MyEchoServer - Version 1.0.0" );
+		String version = new String( "MyEchoServer - Version 1.1.0" );
 		
 		ServerSocket serverSocket = null;
 

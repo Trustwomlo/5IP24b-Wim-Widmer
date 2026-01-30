@@ -5,7 +5,8 @@
 //      where:  ServerIP         is the IP address of the EchoServer
 //              ListenerPort     is the listener port of the EchoServer
 //
-
+// Change-Log
+// 2026-01-30 - V.1.1.0 - Change-Log eingefügt
 import java.io.*;
 import java.net.*;
 
